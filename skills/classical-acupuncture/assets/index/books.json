@@ -1,0 +1,32 @@
+[
+  {
+    "book_id": "zhenjiu-dacheng",
+    "title": "针灸大成",
+    "source_path": "/Users/a1/Desktop/15.《中医古籍大全》700本，阅读器观看/299-针灸大成.txt",
+    "asset_path": "assets/corpus/zhenjiu-dacheng.txt",
+    "encoding": "utf-8",
+    "metadata": {
+      "书名": "针灸大成",
+      "作者": "",
+      "朝代": "",
+      "年份": ""
+    },
+    "chapter_count": 294,
+    "char_count": 273219
+  },
+  {
+    "book_id": "zhenjiu-jiayijing",
+    "title": "针灸甲乙经",
+    "source_path": "/Users/a1/Desktop/15.《中医古籍大全》700本，阅读器观看/301-针灸甲乙经.txt",
+    "asset_path": "assets/corpus/zhenjiu-jiayijing.txt",
+    "encoding": "utf-8",
+    "metadata": {
+      "书名": "针灸甲乙经",
+      "作者": "皇甫谧",
+      "朝代": "晋",
+      "年份": "公元256年"
+    },
+    "chapter_count": 143,
+    "char_count": 147817
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Classical Acupuncture"
+  short_description: "Search and study classical acupuncture texts."
+  default_prompt: "Search the classical acupuncture corpus for an acupoint, channel, disorder, or passage."
